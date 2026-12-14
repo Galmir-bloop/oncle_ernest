@@ -31,6 +31,23 @@ p {
     text-align: justify;
 }
 
+/* =========================
+   LIENS
+========================= */
+
+a:link,
+a:visited {
+    color: black;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: black;
+}
+
+a:active {
+    color: black;
+}
 
 /* =========================
    HEADER / BANNIERE
