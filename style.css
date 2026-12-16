@@ -1,3 +1,4 @@
+
 /* =========================
    BASE
 ========================= */
@@ -65,7 +66,13 @@ header {
     overflow: hidden;
 }
 
-.logo-site {
+/* Logos PC et mobile */
+
+.logo-pc {
+    display: block;
+}
+
+.logo-pc img {
     width: 100%;
     max-width: 810px;
     height: auto;
@@ -74,6 +81,9 @@ header {
     transform: translate(20px, 0);
 }
 
+.logo-mobile {
+    display: none;
+}
 
 /* =========================
    TITRES
@@ -94,7 +104,6 @@ h1 {
 h2 {
     font-size: 17px;
 }
-
 
 /* =========================
    SPOILER
@@ -126,7 +135,6 @@ h2 {
 .spoiler.revele .spoiler-texte {
     visibility: visible;
 }
-
 
 /* =========================
    IMAGES
@@ -292,7 +300,6 @@ nav > .menu-item:hover > span,
     display: block;
 }
 
-
 /* =========================
    VIDEO
 ========================= */
@@ -308,7 +315,6 @@ nav > .menu-item:hover > span,
     height: auto;
     border: 3px solid #777;
 }
-
 
 /* =========================
    FORMULAIRE
@@ -351,7 +357,6 @@ nav > .menu-item:hover > span,
     cursor: pointer;
 }
 
-
 /* =========================
    FOOTER
 ========================= */
@@ -378,7 +383,6 @@ footer a:hover {
     text-decoration: underline;
 }
 
-
 /* =========================
    CLOPORTE
 ========================= */
@@ -404,7 +408,6 @@ body[data-cloporte="v2"] .cloporte {
     width: 48px;
 }
 
-
 /* =========================
    ELEMENTS DU MENU MOBILE
 ========================= */
@@ -429,7 +432,6 @@ body[data-cloporte="v2"] .cloporte {
         letter-spacing: -0.1px;
     }
 
-
     main {
         margin-top: 84px;
         padding: 0 15px;
@@ -440,35 +442,35 @@ body[data-cloporte="v2"] .cloporte {
         top: 0;
         left: 0;
         right: 0;
-
         width: 100%;
         height: 62px;
-
         padding-top: 4px;
-
         background-color: #0EA1A8;
-
         overflow: hidden;
-
         z-index: 1000;
     }
 
     footer {
-    font-size: 10px;
+        font-size: 10px;
     }
 
     /* =========================
        LOGO MOBILE
     ========================= */
 
-    .logo-site {
+    .logo-pc {
+        display: none;
+    }
+
+    .logo-mobile {
+        display: block;
         width: 65%;
         max-width: 430px;
+        height: auto;
         margin-left: 0;
         margin-right: auto;
         transform: translateY(2px);
     }
-
 
     /* =========================
        IMAGES / CONTENU
@@ -498,47 +500,35 @@ body[data-cloporte="v2"] .cloporte {
         width: 100%;
     }
 
-
     /* =========================
        BOUTON MENU
     ========================= */
 
     .bouton-menu-mobile {
         display: flex;
-
         position: fixed;
         top: 12px;
         right: 14px;
-
         width: 42px;
         height: 42px;
-
         padding: 9px;
-
         background: transparent;
         border: none;
         border-radius: 0;
-
         flex-direction: column;
         justify-content: center;
         align-items: center;
         gap: 5px;
-
         cursor: pointer;
-
         z-index: 1002;
-
         -webkit-tap-highlight-color: transparent;
     }
 
     .bouton-menu-mobile span {
         display: block;
-
         width: 23px;
         height: 2px;
-
         background: #000;
-
         transition:
             transform 0.25s ease,
             opacity 0.25s ease;
@@ -573,36 +563,26 @@ body[data-cloporte="v2"] .cloporte {
 
     nav {
         position: fixed;
-
         top: 62px;
         left: 0;
         right: 0;
         bottom: 0;
-
         margin: 0;
         padding: 10px 25px 30px;
-
         background: #ffa310;
-
         border: none;
         border-top: 2px solid #6b4b1d;
         border-radius: 0;
-
         display: block;
-
         overflow-y: auto;
-
         z-index: 1000;
-
         transform: translateX(100%);
-
         transition: transform 0.3s ease;
     }
 
     nav.menu-ouvert {
         transform: translateX(0);
     }
-
 
     /* Suppression des ○ du menu desktop */
 
@@ -611,20 +591,15 @@ body[data-cloporte="v2"] .cloporte {
         display: none;
     }
 
-
     /* =========================
        ELEMENTS PRINCIPAUX
     ========================= */
 
     nav .menu-item {
         display: block;
-
         width: 100%;
-
         margin: 0;
-
         border-bottom: 1px solid #6b4b1d;
-
         text-align: left;
     }
 
@@ -635,21 +610,14 @@ body[data-cloporte="v2"] .cloporte {
     nav .menu-item > a,
     nav .menu-item > span {
         display: block;
-
         width: 100%;
-
         padding: 11px 5px;
-
         font-size: 15px;
         line-height: 1.3;
-
         text-align: left;
-
         text-decoration: none;
-
         color: #000;
     }
-
 
     /* =========================
        LIENS SIMPLES
@@ -663,30 +631,23 @@ body[data-cloporte="v2"] .cloporte {
         padding-left: 10px;
     }
 
-
     /* =========================
        RUBRIQUES AVEC SOUS-MENU
     ========================= */
 
     nav .menu-deroulant > span {
         position: relative;
-
         cursor: pointer;
-
         padding-right: 35px;
     }
 
     nav .menu-deroulant > span::after {
         content: "▼";
-
         position: absolute;
-
         right: 5px;
         top: 50%;
-
         font-size: 14px;
         font-weight: normal;
-
         transform: translateY(-50%);
     }
 
@@ -694,24 +655,18 @@ body[data-cloporte="v2"] .cloporte {
         content: "▲";
     }
 
-
     /* =========================
        SOUS-MENUS
     ========================= */
 
     nav .menu-deroulant .sous-menu {
         display: none !important;
-
         position: static;
-
         width: 100%;
         min-width: 0;
-
         margin: 0;
         padding: 0;
-
         background: #ffa310;
-
         border-top: 1px solid #6b4b1d;
     }
 
@@ -721,26 +676,18 @@ body[data-cloporte="v2"] .cloporte {
 
     nav .sous-menu a {
         display: block;
-
         width: 100%;
-
         padding: 8px 10px 11px 20px;
-
         font-size: 14px;
-
         text-align: left;
-
         text-decoration: none;
-
         color: #000;
-
         border-bottom: 1px solid #6b4b1d;
     }
 
     nav .sous-menu a:last-child {
         border-bottom: none;
     }
-
 
     /* =========================
        DESACTIVATION DU HOVER
@@ -751,7 +698,6 @@ body[data-cloporte="v2"] .cloporte {
     .sous-menu a:hover {
         text-decoration-color: transparent;
     }
-
 
     /* Empêche le focus desktop de maintenir les sous-menus ouverts */
 
